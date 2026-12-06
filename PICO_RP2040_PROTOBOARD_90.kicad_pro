@@ -162,7 +162,7 @@
         "min_track_width": 0.0,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -735,7 +735,7 @@
   "sheets": [
     [
       "bc1e9d25-a29e-5e50-825c-45479a3afee2",
-      "PICO_PROTOBOARD_90"
+      "PICO_RP2040_PROTOBOARD_90"
     ],
     [
       "55765b1d-9023-5b3e-82cc-8275f4344c68",

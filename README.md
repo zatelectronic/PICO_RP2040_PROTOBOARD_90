@@ -11,7 +11,7 @@
 [![KiCad](https://img.shields.io/badge/KiCad-10-blue?logo=kicad&logoColor=white)](https://www.kicad.org/)
 [![PCB](https://img.shields.io/badge/PCB-2%20camadas-426FB6)](#especifica%C3%A7%C3%B5es-da-pcb)
 [![Montagem](https://img.shields.io/badge/Montagem-100%25%20PTH-blueviolet)](#lista-de-materiais)
-[![Parceria](https://img.shields.io/badge/Parceria-NextPCB-e53935)](#nextpcb-%C3%97-zat-electronic)
+[![Parceria](https://img.shields.io/badge/Parceria-NextPCB-e53935)](#parceria-nextpcb-e-zat-electronic)
 [![Projeto](https://img.shields.io/badge/Projeto-ZAT%20ELECTRONIC-black)](https://github.com/zatelectronic)
 [![Brasil](https://img.shields.io/badge/Projetado%20no-Brasil%20%F0%9F%87%A7%F0%9F%87%B7-009c3b)](.)
 
@@ -33,9 +33,9 @@ A **ZAT ELECTRONIC** e a **NextPCB** estão juntas neste projeto para aproximar 
 
 O adaptador coloca o Raspberry Pi Pico em pé e leva os 40 pinos de borda a uma barra macho 1×40 a 90°. O módulo encaixa em duas barras fêmeas removíveis, e a placa ocupa somente uma fileira de contatos na protoboard: mais espaço para montar o experimento.
 
-A serigrafia frontal identifica sinais e grupos; o verso traz tabelas de funções UART, I²C, SPI, PWM e ADC, além dos sinais de alimentação e controle. O projeto prioriza leitura em bancada, montagem through-hole e documentação didática dos pinos.
+A serigrafia frontal identifica sinais e grupos; o verso traz tabelas de funções UART, I²C, SPI, PWM e ADC, além dos sinais de alimentação e controle. O projeto prioriza leitura em bancada, montagem por furos (PTH) e documentação didática dos pinos.
 
-## NextPCB × ZAT ELECTRONIC
+## Parceria NextPCB e ZAT ELECTRONIC
 
 ### Engenharia aberta. Fabricação profissional. Conhecimento compartilhado.
 
@@ -45,7 +45,7 @@ Esta colaboração dá visibilidade ao caminho completo do hardware: **conceito 
 |---|---|
 | Solução visual e fácil de entender | Da placa renderizada à PCB fabricada |
 | Arquivos KiCad e pacote Gerber disponíveis | Leitura do pacote de produção e da serigrafia |
-| Construção 100% through-hole | Montagem, encaixe do módulo e inserção na protoboard |
+| Montagem 100% por furos (PTH) | Montagem, encaixe do módulo e inserção na protoboard |
 | Pinagem e notas técnicas impressas na própria placa | Demonstração prática e dicas de uso seguro |
 | Aplicação em educação, makerspaces e prototipagem | Um projeto aberto criado no Brasil |
 
@@ -77,7 +77,7 @@ A história pode ser apresentada em formatos complementares, conforme o calendá
 ## Destaques de engenharia
 
 - **Pinagem direta e legível:** pino *n* do conector lateral corresponde ao pino *n* do módulo, conforme a orientação indicada no projeto.
-- **Construção acessível:** montagem 100% PTH com soquetes para remover e substituir a placa de desenvolvimento.
+- **Construção acessível:** montagem 100% por furos (PTH) com soquetes para remover e substituir a placa de desenvolvimento.
 - **Referência incorporada:** nomes de pinos, GND em destaque e tabelas funcionais na serigrafia.
 - **Projeto documentado:** esquemático hierárquico, layout PCB, modelos 3D e revisão registrados no repositório.
 - **Pensado para prototipagem:** posicionamento vertical que devolve área de trabalho à protoboard.
@@ -89,7 +89,7 @@ A história pode ser apresentada em formatos complementares, conforme o calendá
 | Placa compatível | Raspberry Pi Pico · RP2040 · módulo padrão de 40 pinos |
 | Dimensões | 106,68 × 46,26 mm |
 | Camadas | 2 · F.Cu e B.Cu |
-| Montagem | 100% through-hole (PTH/THT) |
+| Montagem | 100% por furos metalizados (PTH) |
 | Conector para protoboard | 1×40 a 90° · passo 2,54 mm |
 | Soquetes do módulo | 2 barras fêmeas 1×20 · fileiras a 17,78 mm |
 | Estratégia de roteamento | Sinais em uma face, sem vias; zona GND conforme descrito nas notas do projeto |
@@ -133,7 +133,7 @@ As notas R02/R03 registram verificações de esquema e PCB, serigrafia e ERC/DRC
 <details>
 <summary><b>English brief for the NextPCB marketing team</b></summary>
 
-ZAT ELECTRONIC and NextPCB are partners on this Brazil-designed open hardware project. The adapter stands a popular development board upright on a breadboard, exposes every edge pin through a right-angle header, and adds a practical pinout guide to the PCB itself. KiCad source files, 3D renders, revision notes, and a Gerber/drill package are included. The project offers a clear visual story from design and fabrication through through-hole assembly and a live prototyping demonstration.
+This ZAT ELECTRONIC and NextPCB partner project adapts the 40-pin Raspberry Pi Pico for upright breadboard use. A removable socket and 1×40 right-angle header expose all edge pins while freeing the central breadboard area. Printed tables identify UART, I²C, SPI, PWM, ADC, power, and control signals. KiCad source, 3D renders, revision notes, and Gerber/drill production files are included. Campaign story: a recognizable educational platform transformed into a practical, solderable maker tool.
 
 </details>
 
@@ -145,7 +145,7 @@ ZAT ELECTRONIC and NextPCB are partners on this Brazil-designed open hardware pr
 - [Lista de materiais](#lista-de-materiais)
 - [Esquemático e arquivos](#esquem%C3%A1tico-kicad-10)
 - [Galeria de renders](#galeria-de-renders)
-- [NextPCB × ZAT ELECTRONIC](#nextpcb--zat-electronic)
+- [NextPCB × ZAT ELECTRONIC](#parceria-nextpcb-e-zat-electronic)
 
 ---
 ## Funcionalidades
